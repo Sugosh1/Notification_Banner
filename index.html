@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification-Banner</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        img{
+            margin-left: 12px;
+            display: inline;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+        }
+        .banner{
+            padding-left: 13px;
+            padding-top: 15px;
+            padding-bottom: 55px;
+            margin: 50px ;
+            border-radius: 25px;
+            background-color: rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+        .sender{
+            position:absolute;
+            color: white;
+            font-weight: bold;
+            font-size: x-large;
+            margin-left: 65px;
+            margin-top: 7px;
+        }
+        .message{
+            position:absolute;
+            color:white;
+            font-weight: normal;
+            font-size:medium;
+            margin-left: 65px;
+            margin-top: 41px;
+        }
+        .reply{
+            position:absolute;
+            color: rgb(83, 83, 253);
+            margin-left: 65px;
+            margin-top: 87px;
+            font-size:large; 
+            cursor: pointer;  
+        }
+        .read{
+            position: absolute;
+            color: rgb(83, 83, 253);
+            font-size:large;   
+            margin-top: 87px;      
+            margin-left: 209px;
+            cursor: pointer;  
+        }
+        .mute{
+            position: absolute;
+            color: rgb(83, 83, 253);
+            font-size:large;   
+            margin-top: 87px;      
+            margin-left: 404px;
+            cursor: pointer;  
+        }
+        .time {
+            position: absolute;
+            top: 25px;
+            right: 30px;   
+            color: white;
+            font-weight: lighter;
+            font-size: medium;
+}
+
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <img src="Saulg.jpg" alt="profile-pic">
+        <p style="display:inline-block" class="sender">Bob</p>
+        <p style="display:inline-block" class="message">Did you know that you have rights??!!</p>
+        <p style="display:inline-block" class="reply">Reply</p>
+        <p style="display:inline-block" class="read">Mark as read</p>
+        <p style="display:inline-block" class="mute">Mute</p>
+        <p style="display:inline-block" class="time">Now</p>
+    </div>
+</body>
+</html>
